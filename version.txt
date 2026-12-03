@@ -1,4 +1,4 @@
-version = 3.7.6
-url = https://modsfire.com/E4U3vVyFe67nZoC
+version = 3.7.7
+url = https://modsfire.com/IVMICr4tKO4T1oV
 force = no
 vector = 2612
