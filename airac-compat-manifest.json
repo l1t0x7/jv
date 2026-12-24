@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 18,
-  "version": "2026.11.28.18",
-  "generatedAt": "2026-11-28T16:31:33.960Z",
+  "revision": 20,
+  "version": "2026.12.24.20",
+  "generatedAt": "2026-12-24T11:36:59.442Z",
   "minJeppViewer": "3.6.3",
   "database": "airac-compat.json",
-  "sha256": "cfd51c3c23ca0364120ead42c4c48a5e1fcfc039b92052a99126dc2238184805",
-  "size": 9192970,
+  "sha256": "4f90debb24c8cea5bc18c382bb98ca506c45ae997c0a83b6664bb0eeb2d8868b",
+  "size": 9385358,
   "supportedPairs": [
-    "2503>2612"
+    "2503>2613"
   ],
   "buildProvenance": {
     "algorithm": "compat-rev14",
@@ -19,9 +19,9 @@
       "sha256": "24ca09d38f9305ee39d1df9fb23fa462f03c0c4284c23308a7e137cf191a1e01"
     },
     "target": {
-      "cycle": "2612",
-      "files": 18231,
-      "sha256": "43ff1bf67aa8d93ee014406e3a69e6b46ad6c94793c1364dbc72f8d42c159b35"
+      "cycle": "2613",
+      "files": 18249,
+      "sha256": "a68069d74612b61242d52610465249776756d829a81588a9e19f5d5ca72feb19"
     },
     "thresholds": {
       "shortFingerprintMinLegs": 3,
@@ -33,5 +33,5 @@
       "fixedTrackSubdivisionMaxOffsetNm": 0.15
     }
   },
-  "semanticSha256": "40c9b22902bf2ca0b00ad820610c2335e1d48dc48bfa5a708542d6051694d61a"
+  "semanticSha256": "2ccc601a3ed59a8d0dea908f9a55b395fbbb6469e8c30c4bc3eb4f001b93f4e3"
 }
